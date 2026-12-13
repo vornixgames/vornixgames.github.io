@@ -3,40 +3,144 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Vornix Games</title>
-<meta name="description" content="Vornix Games — developer of Eranvil: Idle Pixel RPG">
-<style>
-  :root { --bg:#14182b; --panel:#1d2340; --text:#e8e6dc; --muted:#a9a8b8; --accent:#e0a84a; --line:#2f3762; }
-  @media (prefers-color-scheme: light) { :root { --bg:#f6f3ea; --panel:#ffffff; --text:#22233a; --muted:#5d5f74; --accent:#a8641a; --line:#ddd6c4; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:640px; margin:0 auto; padding:56px 16px; }
-  .brand { color:var(--accent); font-weight:800; letter-spacing:.12em; font-size:.9rem; }
-  h1 { font-size:2rem; margin:.2em 0; }
-  .card { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:20px; margin-top:28px; }
-  .card h2 { margin:0 0 .3em; font-size:1.25rem; }
-  .muted { color:var(--muted); }
-  a { color:var(--accent); }
-  ul { padding-left:1.2em; margin:.6em 0 0; }
-  footer { color:var(--muted); font-size:.85rem; margin-top:40px; }
-</style>
+<title>Vornix Games · Independent mobile game studio</title>
+<meta name="description" content="Vornix Games is an independent mobile game studio. Makers of Eranvil: Idle Pixel RPG and HerdOut.">
+<meta property="og:title" content="Vornix Games">
+<meta property="og:description" content="Independent mobile game studio. Makers of Eranvil: Idle Pixel RPG and HerdOut.">
+<meta property="og:image" content="https://vornixgames.github.io/assets/hero.jpg">
+<meta name="theme-color" content="#0d0b1f">
+<link rel="icon" href="assets/vornix-icon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-  <div class="brand">◆ VORNIX GAMES</div>
-  <h1>Vornix Games</h1>
-  <p class="muted">Independent mobile game studio.</p>
 
-  <div class="card">
-    <h2>Eranvil: Idle Pixel RPG</h2>
-    <p class="muted">Forge your gear and lead your hero from the Stone Age to the far future. An idle pixel RPG for Android.</p>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/vornix-icon.png" alt=""><span>VORNIX GAMES</span></a>
     <ul>
-      <li><a href="privacy.html">Privacy Policy · Gizlilik Politikası</a></li>
-      <li>Support · Destek: <a href="mailto:vornixgames@gmail.com">vornixgames@gmail.com</a></li>
+      <li><a href="#games">Games</a></li>
+      <li><a href="#policies">Policies</a></li>
+      <li><a href="#contact">Contact</a></li>
     </ul>
   </div>
+</nav>
 
-  <footer>© 2026 Vornix Games</footer>
+<header class="hero">
+  <div class="wrap">
+    <div class="eyebrow">Independent mobile game studio</div>
+    <h1>Small games, <em>made with care.</em></h1>
+    <p>We make mobile games that are easy to pick up and hard to put down. No noise, no tricks: just games we want to play ourselves.</p>
+    <div class="btns">
+      <a class="btn" href="#games">See our games</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="block" id="games">
+    <div class="wrap">
+      <div class="eyebrow">Our games</div>
+      <h2>Play what we make</h2>
+      <p class="lead">Every game is built in-house by a small team, from the first sketch to the last sound effect.</p>
+
+      <article class="game">
+        <div class="art" style="background-image:url(assets/eranvil-feature.jpg)" role="img" aria-label="Eranvil: a hero forging gear across eight ages"></div>
+        <div class="body">
+          <div class="head">
+            <img src="assets/eranvil-icon.png" alt="Eranvil icon">
+            <div>
+              <h3>Eranvil: Idle Pixel RPG</h3>
+              <div class="tags"><span class="tag live">Out now</span><span class="tag">Android</span><span class="tag">RPG</span></div>
+            </div>
+          </div>
+          <p>An auto-battle pixel art RPG that takes your hero through eight eras, from the Stone Age to the Future. Your hero fights on their own; you forge the gear.</p>
+          <ul class="points">
+            <li>Forge random gear in six rarities, odds always on screen</li>
+            <li>8 eras and hundreds of items, from stone axe to plasma blade</li>
+            <li>Skills, companions and progress while you are away</li>
+          </ul>
+          <div class="links">
+            <a class="btn" href="https://play.google.com/store/apps/details?id=com.vornixgames.eranvil" rel="noopener">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.6 2.3c-.2.2-.3.6-.3 1v17.4c0 .4.1.8.3 1l.1.1 9.7-9.7v-.2L3.7 2.2l-.1.1zm13 13.2-3.2-3.2v-.2l3.2-3.2.1.1 3.8 2.2c1.1.6 1.1 1.6 0 2.2l-3.8 2.1h-.1zm.1-.1L13.4 12 3.6 21.8c.4.4 1 .4 1.7 0l11.4-6.4M16.7 8.6 5.3 2.2c-.7-.4-1.3-.4-1.7 0l9.8 9.8 3.3-3.4z"/></svg>
+              Get it on Google Play
+            </a>
+            <a class="small" href="privacy.html">Privacy policy</a>
+          </div>
+        </div>
+      </article>
+      <div class="shots">
+        <img src="assets/eranvil-forge.jpg" alt="Eranvil forge screen" loading="lazy">
+        <img src="assets/eranvil-workshop.jpg" alt="Eranvil workshop screen" loading="lazy">
+        <img src="assets/eranvil-skills.jpg" alt="Eranvil skills screen" loading="lazy">
+        <img src="assets/eranvil-companions.jpg" alt="Eranvil companions screen" loading="lazy">
+      </div>
+
+      <article class="game herd">
+        <div class="art"><img src="assets/herdout-icon.jpg" alt="HerdOut icon: a truck carrying a sheep and a cow"></div>
+        <div class="body">
+          <div class="head">
+            <div>
+              <h3>HerdOut</h3>
+              <div class="tags"><span class="tag soon">Coming soon</span><span class="tag">Android</span><span class="tag">iOS</span><span class="tag">Puzzle</span></div>
+            </div>
+          </div>
+          <p>A cozy 3D puzzle game on the farm. The animals are lining up at the barn door: send out the right trucks in the right order and get every one of them home.</p>
+          <ul class="points">
+            <li>Short, relaxing levels that flow one after another</li>
+            <li>Each animal rides in a truck of its own colour</li>
+            <li>Handy boosters when the road gets crowded</li>
+          </ul>
+          <div class="links">
+            <span class="small">Coming soon to Google Play and the App Store.</span>
+            <a class="small" href="herdout/privacy.html">Privacy policy</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="block" id="policies" style="padding-top:24px">
+    <div class="wrap">
+      <div class="eyebrow">Policies</div>
+      <h2>Your privacy, in plain words</h2>
+      <p class="lead">We do not run our own servers and we never ask for your name, email or phone number. Each game has its own policy, in English and Turkish.</p>
+      <div class="cards">
+        <a class="card" href="privacy.html">
+          <h4>Eranvil privacy policy</h4>
+          <p>Ads, statistics, crash reports and cloud save: what each one does and how to delete your data.</p>
+          <span class="go">Read · Oku →</span>
+        </a>
+        <a class="card" href="herdout/privacy.html">
+          <h4>HerdOut privacy policy</h4>
+          <p>Your progress stays on your device. No accounts, no ads, no tracking.</p>
+          <span class="go">Read · Oku →</span>
+        </a>
+        <a class="card" href="privacy.html#en-delete">
+          <h4>Delete your data</h4>
+          <p>Step-by-step instructions to remove your progress, cloud backup and advertising ID.</p>
+          <span class="go">How to →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="block contact" id="contact">
+    <div class="wrap">
+      <div class="eyebrow">Contact · İletişim</div>
+      <h2>Questions, bugs or ideas?</h2>
+      <p class="lead">Write to us for support, privacy requests or just to say hello. We read every message.</p>
+      <a class="btn" href="mailto:vornixgames@gmail.com">vornixgames@gmail.com</a>
+    </div>
+  </section>
 </main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Vornix Games</span>
+    <span><a href="privacy.html">Eranvil privacy</a> · <a href="herdout/privacy.html">HerdOut privacy</a> · <a href="mailto:vornixgames@gmail.com">Support</a></span>
+  </div>
+</footer>
+
 </body>
 </html>

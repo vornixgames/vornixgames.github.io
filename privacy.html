@@ -5,27 +5,18 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Gizlilik Politikası · Privacy Policy — Eranvil</title>
 <meta name="description" content="Eranvil: Idle Pixel RPG gizlilik politikası / privacy policy — Vornix Games">
-<style>
-  :root { --bg:#14182b; --panel:#1d2340; --text:#e8e6dc; --muted:#a9a8b8; --accent:#e0a84a; --line:#2f3762; }
-  @media (prefers-color-scheme: light) { :root { --bg:#f6f3ea; --panel:#ffffff; --text:#22233a; --muted:#5d5f74; --accent:#a8641a; --line:#ddd6c4; } }
-  * { box-sizing: border-box; }
-  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
-  header a { color:var(--accent); text-decoration:none; font-weight:700; letter-spacing:.04em; }
-  h1 { font-size:1.7rem; margin:.4em 0 .2em; }
-  h2 { font-size:1.15rem; margin:1.8em 0 .4em; color:var(--accent); }
-  .meta { color:var(--muted); font-size:.92rem; }
-  .lang { display:flex; gap:12px; margin:16px 0 8px; flex-wrap:wrap; }
-  .lang a { color:var(--text); background:var(--panel); border:1px solid var(--line); padding:6px 12px; border-radius:6px; text-decoration:none; }
-  section.policy { background:var(--panel); border:1px solid var(--line); border-radius:10px; padding:8px 20px 20px; margin-top:24px; }
-  a { color:var(--accent); }
-  ul { padding-left:1.2em; }
-  footer { color:var(--muted); font-size:.85rem; margin-top:40px; text-align:center; }
-</style>
+<meta name="theme-color" content="#0d0b1f">
+<link rel="icon" href="assets/vornix-icon.png">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
-<main>
-  <header><a href="./">◆ VORNIX GAMES</a></header>
+<nav class="nav">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/vornix-icon.png" alt=""><span>VORNIX GAMES</span></a>
+    <ul><li><a href="./#games">Games</a></li><li><a href="./#policies">Policies</a></li><li><a href="./#contact">Contact</a></li></ul>
+  </div>
+</nav>
+<main class="doc">
   <h1>Eranvil: Idle Pixel RPG</h1>
   <p class="meta">Gizlilik Politikası · Privacy Policy<br>Yürürlük / Effective: 06.12.2026</p>
   <nav class="lang"><a href="#tr">Türkçe</a><a href="#en">English</a></nav>
@@ -55,7 +46,7 @@
     <h2>4. Çocuklar</h2>
     <p>Oyun 13 yaşından küçük çocuklara yönelik değildir ve bilerek 13 yaşından küçüklerden kişisel bilgi toplamayız.</p>
 
-    <h2>5. Verilerinizi silme</h2>
+    <h2 id="tr-delete">5. Verilerinizi silme</h2>
     <ul>
       <li><strong>Cihazdaki ilerleme:</strong> Oyunu kaldırarak veya Android ayarlarından uygulama verilerini temizleyerek silebilirsiniz.</li>
       <li><strong>Bulut yedeği:</strong> Google Play Games uygulamasında Ayarlar &gt; "Play Games hesabını ve verilerini sil" bölümünden Oyun'a ait verileri silebilirsiniz.</li>
@@ -98,7 +89,7 @@
     <h2>4. Children</h2>
     <p>The Game is not directed to children under 13 and we do not knowingly collect personal information from children under 13.</p>
 
-    <h2>5. Deleting your data</h2>
+    <h2 id="en-delete">5. Deleting your data</h2>
     <ul>
       <li><strong>Progress on your device:</strong> Uninstall the Game or clear its app data in Android settings.</li>
       <li><strong>Cloud backup:</strong> In the Google Play Games app, go to Settings &gt; "Delete Play Games account &amp; data" to delete the Game's data.</li>
@@ -116,7 +107,7 @@
     <p>Vornix Games · <a href="mailto:vornixgames@gmail.com">vornixgames@gmail.com</a></p>
   </section>
 
-  <footer>© 2026 Vornix Games</footer>
 </main>
+<footer class="site"><div class="wrap"><span>© 2026 Vornix Games</span><span><a href="mailto:vornixgames@gmail.com">vornixgames@gmail.com</a></span></div></footer>
 </body>
 </html>
